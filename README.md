@@ -14,10 +14,17 @@
 
 **Graphs Used:** Scatterplot, Q-Q Plot, Histogram
 
-**Results:** The analysis found a statistically significant relationship between the number of games released by a publisher and its total global sales. The regression model had an R² of 0.283, meaning that approximately 28.3% of the variation in total global sales can be explained by the number of games released. This displays relatively weak relationship. The null hypothesis was rejected.
+**Results:** Both regressions found a statistically significant positive relationship, so the null hypothesis was rejected.
 
-**Limitations:** The results cannot necessarily be generalized throughout the gaming industry, as the dataset only contains PS4 games.
+| Publishers included | Number of publishers | R² | p-value |
+|---|---|---|---|
+| All publishers | 152 | 0.539 | < 0.001 |
+| More than 10 games released | 23 | 0.283 | 0.009 |
 
-**Conclusion:** The data and analysis show that there is a significant relationship between the number of games released and global sales. However, the relationship is relatively weak, and it does not necessarily hold true for the entire gaming industry.
+Across all publishers, the number of games released explains about 53.9% of the variation in total global sales. Among publishers with more than 10 games, it explains about 28.3%, so the relationship is weaker for larger publishers.
+
+**Limitations:** The results cannot necessarily be generalized throughout the gaming industry, as the dataset only contains PS4 games. The residuals were also not normally distributed, so the p-values should be read with caution.
+
+**Conclusion:** The data and analysis show that there is a significant relationship between the number of games released and global sales. However, the relationship is weaker among publishers with more than 10 games, and it does not necessarily hold true for the entire gaming industry.
 
 
